@@ -22,5 +22,14 @@
       custom-style="width: 600rpx; height: 88rpx; border-radius: 44rpx; margin-top: 80rpx;"
       bindtap="login"
     >快捷登录</van-button>
+    <!-- 取消登录按钮 -->
+    <van-button
+      type="info"
+      block
+      plain
+      color="#8280FF"
+      custom-style="width: 600rpx; height: 88rpx; border-radius: 44rpx; margin-top: 32rpx;"
+      bindtap="cancelLogin"
+    >取消登录</van-button>
   </view>
 </view>

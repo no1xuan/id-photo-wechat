@@ -1,4 +1,4 @@
-<header title="智能抠图"></header>
+<header title="六寸排版照"></header>
 <view class="main" style="top:88px">
   <view class="rect white" wx:if="{{isGenerated==1 || isGenerated==2}}">
     <text class="top-left"></text>
@@ -15,24 +15,65 @@
         <view style="font-size: 28rpx">上传成功</view>
     </view>
   </view>
-    <image wx:if="{{isGenerated==3}}" src="{{uploadedImageUrl}}" mode="aspectFit" class="uploaded-image"></image>
+  <image wx:if="{{isGenerated==3}}" src="{{uploadedImageUrl}}" mode="aspectFit" class="uploaded-image"></image>
 </view>
 <view class="bottom" wx:if="{{isGenerated==1 || isGenerated==2}}">
-    <view class="dpi-title">DPI设置：</view>
-    <view class="dpi-input">
-      <van-field
-        value="{{ dpi }}"
-        type="number"
-        input-align="center"
-        border="{{ false }}"
-        custom-style="background: #F5F7FA; border-radius: 32rpx; padding: 10rpx 24rpx"
-        placeholder="非必填（默认300）"
-        bindinput="onDpiInput"
-      />
+  <view style="margin-bottom: 32rpx;">
+    <view style="font-size: 28rpx; color: #323232; font-weight: 500; margin-bottom: 16rpx;">参数设置（可选）</view>
+    <view style="display: flex; flex-wrap: wrap; gap: 24rpx 32rpx;">
+      <view style="flex: 1 1 40%; min-width: 180rpx;">
+        <view style="font-size: 24rpx; color: #666; margin-bottom: 8rpx;">DPI</view>
+        <van-field
+          value="{{ dpi }}"
+          type="number"
+          input-align="center"
+          border="{{ false }}"
+          custom-style="background: #F5F7FA; border-radius: 24rpx; padding: 10rpx 16rpx"
+          placeholder="默认300"
+          bindinput="onDpiInput"
+        />
+      </view>
+      <view style="flex: 1 1 40%; min-width: 180rpx;">
+        <view style="font-size: 24rpx; color: #666; margin-bottom: 8rpx;">KB限制</view>
+        <van-field
+          value="{{ kb }}"
+          type="number"
+          input-align="center"
+          border="{{ false }}"
+          custom-style="background: #F5F7FA; border-radius: 24rpx; padding: 10rpx 16rpx"
+          placeholder="默认不限制"
+          bindinput="onKbInput"
+        />
+      </view>
+      <view style="flex: 1 1 40%; min-width: 180rpx;">
+        <view style="font-size: 24rpx; color: #666; margin-bottom: 8rpx;">宽度(px)</view>
+        <van-field
+          value="{{ width }}"
+          type="number"
+          input-align="center"
+          border="{{ false }}"
+          custom-style="background: #F5F7FA; border-radius: 24rpx; padding: 10rpx 16rpx"
+          placeholder="默认295"
+          bindinput="onWidthInput"
+        />
+      </view>
+      <view style="flex: 1 1 40%; min-width: 180rpx;">
+        <view style="font-size: 24rpx; color: #666; margin-bottom: 8rpx;">高度(px)</view>
+        <van-field
+          value="{{ height }}"
+          type="number"
+          input-align="center"
+          border="{{ false }}"
+          custom-style="background: #F5F7FA; border-radius: 24rpx; padding: 10rpx 16rpx"
+          placeholder="默认413"
+          bindinput="onHeightInput"
+        />
+      </view>
     </view>
-    <view class="btn-wrapper">
-      <button class="btn btn-blue" bindtap="imageDivision">开始抠图</button>
-    </view>
+  </view>
+  <view class="btn-wrapper">
+    <button class="btn btn-blue" bindtap="imageDivision">开始制作</button>
+  </view>
 </view>
 
 <view class="bottom" wx:if="{{isGenerated==3}}">

@@ -14,14 +14,14 @@
   <!-- 图片布局 -->
   <view style="display: flex; width: 100%; height: 370rpx; margin: 15rpx 0rpx 30rpx 0rpx;">
     <view style="margin-left: 35rpx;" bindtap="indexGoNextPage" data-type="0">
-      <image src="../../assets/icon/one-inch.png" style="width: 328rpx; height: 370rpx;"></image>
+      <image src="../../assets/icon/one-inch.jpg" style="width: 328rpx; height: 370rpx;"></image>
     </view>
     <view style="width: 50%; display: flex; flex-direction: column; margin-left: 26rpx;">
       <view style="width: 332rpx; height: 172rpx;" bindtap="indexGoNextPage" data-type="1">
-        <image src="../../assets/icon/two-inch.png" style="width: 332rpx; height: 172rpx;"></image>
+        <image src="../../assets/icon/two-inch.jpg" style="width: 332rpx; height: 172rpx;"></image>
       </view>
       <view style="width: 332rpx; height: 172rpx; margin-top: 29rpx;" bindtap="navigateTo" data-url="/pages/cutout/index">
-        <image src="../../assets/icon/change-bg.png" style="width: 332rpx; height: 172rpx;"></image>
+        <image src="../../assets/icon/change-bg.jpg" style="width: 332rpx; height: 172rpx;"></image>
       </view>
     </view>
   </view>
